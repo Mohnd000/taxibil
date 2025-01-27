@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tech Project Map</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header>G13 Taxibil</header>
+
+    <!-- Rounded switch with aligned text -->
+    <label id="switch">
+        <input type="checkbox" id = "bort">
+        <span class="slider round"></span>
+        <h2 id="auto">Toggle Auto</h2>
+    </label>
+
+
+    <label id="textline">
+        
+        <strong>Route: </strong><input type="text" id="inputText" placeholder="A-B-C-D">
+        <input type="submit" id="submitButton" value="Submit">
+    </label>
+
+
+    <div id="map">
+        <div class="boxes">
+            <div id="boxUL"></div>
+            <div id="boxUR"></div>
+            <div id="boxML"></div>
+            <div id="boxMM"></div>
+            <div id="boxMR"></div>
+            <div id="boxDL"></div>
+            <div id="boxDR"></div>
+        </div>
+    </div>
+    
+
+    <div id="stats">
+        <ul>
+            <li id="speed"><strong>Speed:</strong> --</li>
+            <li id="distance"><strong>Distance:</strong> --</li>
+            <li id="angle"><strong>Angle:</strong> --</li>
+            <li id="acceleration"><strong>Acceleration:</strong> --</li>
+            <li id="drive"><strong>Drive:</strong> --</li>
+            <li id="theta"><strong>Theta:</strong> --</li>
+            <li id="control"><strong>Control:</strong> --</li>
+        </ul>
+    </div>
+    <div id="control">Video</div>
+	<div id="video">
+    	<img id="image_current" src="" width="600" height="600">
+    	<img id="image_buffer" src="" width="600" height="600" style="display:none;">
+	</div>
+</body>
+</html>

@@ -1,0 +1,163 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #abe0ff;
+}
+
+header {
+    font-size: 24px;
+    font-weight: 600;
+    margin-top: 20px;
+    color: #333;
+}
+
+#switch {
+    display: flex;
+    align-items: center;
+    margin: 20px;
+    gap: 10px;
+    
+}
+
+.slider {
+    position: relative;
+    display: inline-block;
+    width: 34px;
+    height: 20px;
+    flex-shrink: 0;
+}
+
+.slider input {
+    display: none;
+    opacity: 0;
+    width: 0;
+    height: 0;
+}
+
+.slider.round {
+    border-radius: 20px;
+    background-color: #ccc;
+    cursor: pointer;
+}
+
+.slider.round::before {
+    content: "";
+    position: absolute;
+    width: 12px;
+    height: 12px;
+    background-color: white;
+    border-radius: 50%;
+    top: 4px;
+    left: 4px;
+    transition: 0.4s;
+}
+
+input:checked + .slider.round {
+    background-color: #00ff00;
+}
+
+input:checked + .slider.round::before {
+    transform: translateX(14px);
+}
+
+#auto {
+    margin: 0;
+    font-size: 18px;
+    color: #1a1a1a;
+    font-weight: 600;
+    line-height: 20px;
+    white-space: nowrap;
+}
+
+
+
+#map {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    background-color: rgb(105, 105, 105);
+    width: 450px;
+    height: 350px;
+    border: 10px solid black;
+    padding: 50px;
+    margin: 20px;
+    
+}
+
+.boxes div {
+    width: 150px;
+    height: 50px;
+    background-color: #ffffff;
+    position: absolute;
+    transform-origin: center;
+    box-shadow: 0px 0px 10px 3px rgba(0, 0, 0, 0.5);;
+}
+
+/* Box positions and rotations */
+#boxUL {
+    top: 100px;
+    left: 100px;
+}
+
+#boxUR {
+    top: 100px;
+    left: 300px;
+}
+
+#boxML {
+    top: 200px;
+    left: 0px;
+    transform: rotate(90deg);
+}
+
+#boxMM {
+    top: 200px;
+    left: 200px;
+    transform: rotate(90deg);
+}
+
+#boxMR {
+    top: 200px;
+    left: 400px;
+    transform: rotate(90deg);
+}
+
+#boxDL {
+    top: 300px;
+    left: 100px;
+}
+
+#boxDR {
+    top: 300px;
+    left: 300px;
+}
+
+#stats {
+    margin-top: -370px;
+    margin-left: -900px;
+    font-size: 16px;
+}
+
+#stats ul {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+    justify-content: center;
+}
+
+#stats li {
+    margin: 5px 0;
+}
+
+#stats strong {
+    color: #333;
+}
+
+#control{
+    margin-top: 150px;
+}

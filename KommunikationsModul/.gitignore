@@ -1,0 +1,5 @@
+__pycache__
+build/
+.vscode
+contours.jpg
+img_test.jpg

@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Raspberry Pi WebSocket GUI</title>
+</head>
+<body>
+    <h1>Raspberry Pi WebSocket GUI</h1>
+    <script src="script.js"></script>
+    <div id="speed">Speed: --</div>
+    <div id="distance">Distance: --</div>
+    <div id="angle">Angle: --</div>
+    <div id="acceleration">Acceleration: --</div>
+    <div id="drive">Drive: --</div>
+    <div id="theta">Theta: --</div>
+    <div id="control">Control: --</div>
+    <img id="image" src="" alt="Live Image" width="300">
+    <div class="buttons">
+        <button onclick="send_command('auto')">Auto</button>
+        <button onclick="send_command('manual')">Manual</button>
+        <button onclick="send_command('forward')">Forward</button>
+        <button onclick="send_command('brake')">Brake</button>
+        <button onclick="send_command('neutral')">Neutral</button>
+        <button onclick="send_command('forward_left')">Forward left</button>
+        <button onclick="send_command('forward_right')">Forward right</button>
+    </div>
+</body>
+</html>

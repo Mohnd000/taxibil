@@ -1,0 +1,4 @@
+avr-programming/build/
+*.hex
+*.o
+*.elf
